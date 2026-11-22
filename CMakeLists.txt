@@ -21,6 +21,13 @@ add_executable(leichtdb
         src/main.cpp
         src/include/storage/disk/disk_schedular.h
         src/include/common/channel.h
+        src/include/buffer/arc_replacer.h
+        src/buffer/arc_replacer.cpp
+        src/include/buffer/buffer_pool_manager.h
+        src/include/storage/page/page_guard.h
+        src/storage/page/page_guard.cpp
+        src/buffer/buffer_pool_manager.cpp
+        src/include/common/macros.h
 )
 target_link_libraries(leichtdb PRIVATE leichtdb_lib)
 

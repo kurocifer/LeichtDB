@@ -28,6 +28,8 @@ namespace leichtdb {
 
         auto CreatePromise() -> DiskSchedularPromise{ return {};}
 
+        void DeallocatePage(page_id_t pid) {disk_manager_->DeletePage(pid);}
+
     private:
         DiskManager *disk_manager_;
         Channel<std::optional<DiskRequest>> request_queue_;
