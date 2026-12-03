@@ -98,7 +98,6 @@ void ReadPageGuard::Drop() {
   }
 
   is_valid_ = false;
-  frame_->rwlatch_.unlock();
   frame_->rwlatch_.unlock_shared();
 
   // mark frame as evictable if this was the last reference

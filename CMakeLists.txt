@@ -28,6 +28,22 @@ add_executable(leichtdb
         src/storage/page/page_guard.cpp
         src/buffer/buffer_pool_manager.cpp
         src/include/common/macros.h
+        src/include/storage/table/rid.h
+        src/include/storage/table/tuple.h
+        src/include/storage/table/table_page.h
+        src/storage/table/table_page.cpp
+        src/include/storage/table/table_heap.h
+        src/storage/table/table_heap.cpp
+        src/include/storage/table/table_iterator.h
+        src/include/type/value.h
+        src/include/catalog/schema.h
+        src/include/catalog/catalog.h
+        src/include/execution/expressions.h
+        src/include/execution/execution.h
+        src/include/sql/lexer.h
+        src/include/sql/ast.h
+        src/include/sql/parser.h
+        src/include/sql/sql_engine.h
 )
 target_link_libraries(leichtdb PRIVATE leichtdb_lib)
 
